@@ -1,0 +1,7 @@
+{
+  "name": "مدیریت شارژ ساختمان",
+  "description": "سیستم مدیریت و محاسبه هوشمند شارژ ماهانه واحدهای ساختمان با طراحی مدرن iOS و خروجی PDF",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+

@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">مدیریت شارژ ساختمان</string>
+    <string name="widget_summary_title">خلاصه مالی ساختمان</string>
+    <string name="widget_summary_description">نمایش زنده واریزی‌ها، بدهی‌ها و وضعیت شارژ ماهانه در صفحه اصلی</string>
+    <string name="widget_units_title">وضعیت بدهی واحدها</string>
+    <string name="widget_units_description">دسترسی سریع به شماره کارت مدیر و لیست وضعیت تسویه واحدها</string>
+</resources>
